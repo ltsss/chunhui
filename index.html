@@ -1,0 +1,1905 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高端茶桌定制｜私人定制轻奢实木茶台｜别墅豪宅茶室茶桌源头工厂｜晖春堂茶台</title>
+    <meta name="description" content="高端茶桌定制源头工厂，专注新中式、轻奢风格实木茶台定制。精选北美黑胡桃木、天然奢石、岩板等高端材质，原创设计，匠心工艺，可按需定制尺寸、风格与功能，适配别墅、大平层高端会所茶室空间，一站式高端茶家具定制">
+    <meta name="keywords" content="高端茶桌定制，新中式茶桌，轻奢实木茶台，别墅茶桌，豪宅茶室家具，黑胡桃木茶桌，岩板奢石茶台，茶桌椅组合定制">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ink: #0a0a0a;
+            --gold: #b8956b;
+            --gold-light: #d4b896;
+            --cream: #f8f5f0;
+            --warm: #f0ebe3;
+            --stone: #e5e0d8;
+            --gray: #6b6560;
+            --white: #ffffff;
+            --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        html { scroll-behavior: smooth; }
+        
+        body {
+            font-family: 'Noto Sans SC', -apple-system, sans-serif;
+            color: var(--ink);
+            background: var(--cream);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        .nav {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 1000;
+            height: 70px;
+            padding: 0 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(248, 245, 240, 0.98);
+            backdrop-filter: blur(20px);
+            box-shadow: 0 1px 0 var(--stone);
+            transition: all 0.5s var(--ease-out);
+        }
+        
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            height: 100%;
+        }
+        
+        .nav-logo img {
+            height: 50px;
+            width: auto;
+            max-width: 160px;
+            object-fit: contain;
+            display: block;
+        }
+        
+        .nav-menu {
+            display: flex;
+            gap: 40px;
+            list-style: none;
+        }
+        
+        .nav-menu a {
+            font-size: 13px;
+            letter-spacing: 2px;
+            color: var(--white);
+            text-decoration: none;
+            position: relative;
+            padding: 8px 0;
+            transition: color 0.3s ease;
+        }
+        
+        .nav.scrolled .nav-menu a { color: var(--ink); }
+        
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0;
+            width: 0; height: 1px;
+            background: var(--gold);
+            transition: width 0.4s var(--ease-out);
+        }
+        
+        .nav-menu a:hover::after,
+        .nav-menu a.active::after { width: 100%; }
+        
+        .nav-cta {
+            padding: 12px 28px;
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-decoration: none;
+            transition: all 0.4s var(--ease-out);
+        }
+        
+        .nav-cta:hover { background: var(--gold); color: var(--ink); }
+
+        .section {
+            min-height: 100vh;
+            width: 100%;
+            position: relative;
+            display: flex;
+            align-items: center;
+        }
+
+        /* 首页 Hero */
+        .hero {
+            background: var(--ink);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-bg {
+            position: absolute;
+            inset: 0;
+            opacity: 0.6;
+        }
+        
+        .hero-bg::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: url('images/ppbj.jpeg') center/cover;
+            filter: grayscale(30%) brightness(0.4);
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(10,10,10,0.9) 0%, rgba(10,10,10,0.4) 50%, rgba(10,10,10,0.8) 100%);
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 80px;
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+        
+        .hero-text { color: var(--white); }
+        
+        .hero-label {
+            font-size: 11px;
+            letter-spacing: 6px;
+            color: var(--gold);
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        
+        .hero-label::before {
+            content: '';
+            width: 60px; height: 1px;
+            background: var(--gold);
+        }
+        
+        .hero-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 72px;
+            font-weight: 300;
+            letter-spacing: 16px;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+        
+        .hero-title span {
+            display: block;
+            font-size: 28px;
+            letter-spacing: 8px;
+            color: var(--gold-light);
+            margin-top: 20px;
+            font-weight: 400;
+        }
+        
+        .hero-desc {
+            font-size: 16px;
+            color: rgba(255,255,255,0.7);
+            line-height: 2;
+            max-width: 480px;
+            margin-bottom: 50px;
+        }
+        
+        .hero-actions { display: flex; gap: 20px; }
+        
+        .btn-primary {
+            padding: 18px 40px;
+            background: var(--gold);
+            color: var(--ink);
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-decoration: none;
+            transition: all 0.4s var(--ease-out);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); }
+        
+        .btn-secondary {
+            padding: 18px 40px;
+            border: 1px solid rgba(255,255,255,0.3);
+            color: var(--white);
+            font-size: 13px;
+            letter-spacing: 3px;
+            text-decoration: none;
+            transition: all 0.4s var(--ease-out);
+        }
+        
+        .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+        
+        .hero-visual { position: relative; }
+        
+        .hero-image-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 3/4;
+            border: 1px solid rgba(184,149,107,0.3);
+            padding: 20px;
+        }
+        
+        .hero-image {
+            width: 100%; height: 100%;
+            object-fit: cover;
+            filter: grayscale(20%);
+        }
+        
+        .hero-image-badge {
+            position: absolute;
+            bottom: -20px; left: 40px;
+            background: var(--gold);
+            padding: 20px 30px;
+        }
+        
+        .hero-image-badge span {
+            display: block;
+            font-family: 'Noto Serif SC', serif;
+            font-size: 14px;
+            letter-spacing: 4px;
+            color: var(--ink);
+        }
+        
+        .hero-image-badge strong {
+            display: block;
+            font-family: 'Noto Serif SC', serif;
+            font-size: 24px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: var(--ink);
+            margin-top: 5px;
+        }
+        
+        .scroll-hint {
+            position: absolute;
+            bottom: 40px; left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            color: rgba(255,255,255,0.5);
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+        
+        .scroll-hint::after {
+            content: '';
+            width: 1px; height: 60px;
+            background: linear-gradient(to bottom, var(--gold), transparent);
+            animation: scrollPulse 2s infinite;
+        }
+        
+        @keyframes scrollPulse {
+            0%, 100% { opacity: 0.3; transform: scaleY(0.5); }
+            50% { opacity: 1; transform: scaleY(1); }
+        }
+
+        /* 品牌页 - 标签模块 */
+        .brand-section {
+            background: var(--cream);
+            padding: 120px 80px;
+            min-height: auto;
+        }
+
+        .brand-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .brand-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .brand-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 48px;
+            font-weight: 300;
+            letter-spacing: 8px;
+            line-height: 1.3;
+        }
+
+        .brand-title em {
+            color: var(--gold);
+            font-style: normal;
+        }
+
+        /* 标签导航 */
+        .brand-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-bottom: 60px;
+            border-bottom: 1px solid var(--stone);
+        }
+
+        .brand-tab {
+            padding: 20px 0;
+            background: none;
+            border: none;
+            font-family: 'Noto Serif SC', serif;
+            font-size: 18px;
+            font-weight: 400;
+            letter-spacing: 4px;
+            color: var(--gray);
+            cursor: pointer;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .brand-tab:hover {
+            color: var(--ink);
+        }
+
+        .brand-tab.active {
+            color: var(--ink);
+        }
+
+        .brand-tab.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: var(--gold);
+        }
+
+        /* 标签内容 */
+        .brand-tab-content {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .brand-tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* 品牌理念样式 */
+        .brand-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+            margin-bottom: 80px;
+        }
+
+        .brand-visual img {
+            width: 100%;
+            aspect-ratio: 4/5;
+            object-fit: cover;
+        }
+
+        .brand-quote {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 22px;
+            line-height: 2;
+            color: var(--gray);
+            padding-left: 30px;
+            border-left: 3px solid var(--gold);
+            margin-bottom: 40px;
+        }
+
+        .brand-desc {
+            font-size: 15px;
+            color: var(--gray);
+            line-height: 2;
+            margin-bottom: 50px;
+        }
+
+        .brand-features {
+            display: flex;
+            gap: 40px;
+        }
+
+        .brand-feature {
+            text-align: center;
+        }
+
+        .feature-num {
+            display: block;
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 15px;
+            border: 2px solid var(--gold);
+            border-radius: 50%;
+            font-family: 'Noto Serif SC', serif;
+            font-size: 24px;
+            color: var(--gold);
+            line-height: 56px;
+        }
+
+        .feature-text {
+            font-size: 14px;
+            letter-spacing: 2px;
+            color: var(--ink);
+        }
+
+        .philosophy-cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .philosophy-card {
+            background: var(--white);
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.4s ease;
+        }
+
+        .philosophy-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+
+        .philosophy-card-icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 25px;
+            color: var(--gold);
+        }
+
+        .philosophy-card-icon svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .philosophy-card h4 {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 20px;
+            font-weight: 400;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            color: var(--ink);
+        }
+
+        .philosophy-card p {
+            font-size: 14px;
+            color: var(--gray);
+            line-height: 1.8;
+        }
+
+        /* 品牌实力样式 */
+        .strength-stats {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 40px;
+            margin-bottom: 80px;
+            padding: 50px 0;
+            border-top: 1px solid var(--stone);
+            border-bottom: 1px solid var(--stone);
+        }
+
+        .strength-stat {
+            text-align: center;
+            position: relative;
+        }
+
+        .strength-stat:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: -20px;
+            top: 20%;
+            bottom: 20%;
+            width: 1px;
+            background: var(--stone);
+        }
+
+        .strength-stat-num {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 48px;
+            font-weight: 300;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+
+        .strength-stat-label {
+            font-size: 14px;
+            letter-spacing: 3px;
+            color: var(--ink);
+            margin-bottom: 5px;
+        }
+
+        .strength-stat-desc {
+            font-size: 13px;
+            color: var(--gray);
+        }
+
+        .strength-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        .strength-feature {
+            background: var(--white);
+            overflow: hidden;
+            transition: all 0.4s ease;
+        }
+
+        .strength-feature:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.06);
+        }
+
+        .strength-feature-image {
+            width: 100%;
+            aspect-ratio: 16/10;
+            overflow: hidden;
+            background: var(--warm);
+        }
+
+        .strength-feature-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .strength-feature:hover .strength-feature-image img {
+            transform: scale(1.05);
+        }
+
+        .strength-feature-content {
+            padding: 30px;
+            display: flex;
+            gap: 20px;
+        }
+
+        .strength-feature-icon {
+            width: 50px;
+            height: 50px;
+            font-size: 28px;
+            flex-shrink: 0;
+        }
+
+        .strength-feature-text h4 {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 18px;
+            font-weight: 400;
+            letter-spacing: 3px;
+            margin-bottom: 12px;
+            color: var(--ink);
+        }
+
+        .strength-feature-text p {
+            font-size: 14px;
+            color: var(--gray);
+            line-height: 1.8;
+        }
+
+        /* 统计数据 */
+        .stats {
+            background: var(--ink);
+            padding: 100px 80px;
+            min-height: auto;
+        }
+        
+        .stats-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 60px;
+        }
+        
+        .stat-item {
+            text-align: center;
+            position: relative;
+        }
+        
+        .stat-item:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: -30px; top: 20%; bottom: 20%;
+            width: 1px;
+            background: rgba(184,149,107,0.2);
+        }
+        
+        .stat-number {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 64px;
+            font-weight: 300;
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            letter-spacing: 3px;
+            color: rgba(255,255,255,0.6);
+        }
+        
+        .stat-desc {
+            font-size: 12px;
+            color: rgba(255,255,255,0.4);
+            margin-top: 8px;
+        }
+
+        /* 臻选系列 */
+        .collection {
+            background: var(--cream);
+            padding: 120px 80px;
+        }
+        
+        .collection-container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .collection-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .collection-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        
+        .collection-card {
+            background: var(--white);
+            position: relative;
+            cursor: pointer;
+            transition: all 0.5s var(--ease-out);
+            overflow: hidden;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+        
+        .collection-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.08);
+        }
+        
+        .collection-card-image {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+        }
+        
+        .collection-card-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s var(--ease-out);
+        }
+        
+        .collection-card:hover .collection-card-img { transform: scale(1.08); }
+        
+        .collection-card-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(10,10,10,0.6) 0%, transparent 50%);
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            display: flex;
+            align-items: flex-end;
+            padding: 25px;
+        }
+        
+        .collection-card:hover .collection-card-overlay { opacity: 1; }
+        
+        .collection-card-view {
+            color: var(--white);
+            font-size: 12px;
+            letter-spacing: 3px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .collection-card-view::after {
+            content: '→';
+            transition: transform 0.3s ease;
+        }
+        
+        .collection-card:hover .collection-card-view::after { transform: translateX(5px); }
+        
+        .collection-card-body { 
+            padding: 28px;
+            border-top: 1px solid var(--stone);
+        }
+        
+        .collection-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 12px;
+        }
+        
+        .collection-card-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 22px;
+            font-weight: 400;
+            letter-spacing: 3px;
+            color: var(--ink);
+        }
+        
+        .collection-card-tag {
+            font-size: 10px;
+            letter-spacing: 2px;
+            color: var(--gold);
+            padding: 6px 12px;
+            border: 1px solid var(--gold);
+            background: rgba(184,149,107,0.05);
+        }
+        
+        .collection-card-spec {
+            font-size: 13px;
+            color: var(--gray);
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+        
+        .collection-card-desc {
+            font-size: 14px;
+            color: var(--gray);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* 定制服务 */
+        .customize {
+            background: var(--cream);
+            padding: 120px 80px;
+        }
+        
+        .customize-container { max-width: 1400px; margin: 0 auto; }
+        
+        .customize-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+        
+        .customize-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+        
+        .customize-card {
+            background: var(--white);
+            padding: 50px 40px;
+            position: relative;
+            transition: all 0.4s var(--ease-out);
+        }
+        
+        .customize-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0;
+            height: 3px;
+            background: var(--gold);
+            transform: scaleX(0);
+            transition: transform 0.4s var(--ease-out);
+        }
+        
+        .customize-card:hover::before { transform: scaleX(1); }
+        
+        .customize-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+        }
+        
+        .customize-card-num {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 48px;
+            font-weight: 300;
+            color: var(--stone);
+            margin-bottom: 20px;
+        }
+        
+        .customize-card-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 22px;
+            font-weight: 400;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+        }
+        
+        .customize-card-desc {
+            font-size: 14px;
+            color: var(--gray);
+            line-height: 1.8;
+        }
+        
+        .customize-process {
+            margin-top: 80px;
+            display: flex;
+            justify-content: center;
+            gap: 0;
+        }
+        
+        .process-step {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 0 40px;
+            position: relative;
+        }
+        
+        .process-step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            right: 0; top: 50%;
+            width: 40px; height: 1px;
+            background: var(--stone);
+        }
+        
+        .process-icon {
+            width: 60px; height: 60px;
+            border: 1px solid var(--gold);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Noto Serif SC', serif;
+            font-size: 20px;
+            color: var(--gold);
+        }
+        
+        .process-text h4 {
+            font-size: 16px;
+            letter-spacing: 2px;
+            margin-bottom: 5px;
+        }
+        
+        .process-text p {
+            font-size: 13px;
+            color: var(--gray);
+        }
+
+        /* 材质工艺 */
+        .craftsmanship {
+            background: var(--ink);
+            padding: 120px 80px;
+            min-height: auto;
+        }
+        
+        .craft-container { max-width: 1400px; margin: 0 auto; }
+        
+        .craft-header {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+        
+        .craft-header .section-title { color: var(--white); }
+        
+        .craft-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1px;
+            background: rgba(184,149,107,0.2);
+        }
+        
+        .craft-item {
+            background: var(--ink);
+            padding: 50px;
+            display: flex;
+            gap: 30px;
+            transition: all 0.4s ease;
+        }
+        
+        .craft-item:hover { background: #1a1a1a; }
+        
+        .craft-icon {
+            width: 70px; height: 70px;
+            border: 1px solid var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .craft-icon span {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 28px;
+            color: var(--gold);
+        }
+        
+        .craft-content h3 {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 20px;
+            font-weight: 400;
+            letter-spacing: 3px;
+            color: var(--white);
+            margin-bottom: 15px;
+        }
+        
+        .craft-content p {
+            font-size: 14px;
+            color: rgba(255,255,255,0.5);
+            line-height: 1.8;
+        }
+
+        /* 联系我们 */
+        .contact {
+            background: var(--cream);
+            padding: 120px 80px;
+        }
+        
+        .contact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 100px;
+        }
+        
+        .contact-info h2 {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 36px;
+            font-weight: 300;
+            letter-spacing: 6px;
+            margin-bottom: 40px;
+        }
+        
+        .contact-item {
+            margin-bottom: 40px;
+            padding-left: 30px;
+            border-left: 2px solid var(--gold);
+        }
+        
+        .contact-item h4 {
+            font-size: 12px;
+            letter-spacing: 3px;
+            color: var(--gold);
+            margin-bottom: 10px;
+        }
+        
+        .contact-item p {
+            font-size: 18px;
+            color: var(--ink);
+            letter-spacing: 1px;
+        }
+        
+        .contact-qr {
+            background: var(--white);
+            padding: 60px;
+            text-align: center;
+            border: 1px solid var(--stone);
+        }
+        
+        .contact-qr h3 {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 24px;
+            font-weight: 400;
+            letter-spacing: 4px;
+            margin-bottom: 15px;
+        }
+        
+        .contact-qr p {
+            font-size: 14px;
+            color: var(--gray);
+            margin-bottom: 30px;
+        }
+        
+        .contact-qr-img {
+            width: 200px; height: 200px;
+            margin: 0 auto 20px;
+            background: var(--warm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .contact-qr-img img { max-width: 90%; max-height: 90%; }
+        
+        .contact-qr-note {
+            font-size: 12px;
+            color: #9a9590;
+            letter-spacing: 2px;
+        }
+
+        /* 页脚 */
+        .footer {
+            background: var(--ink);
+            padding: 60px 80px 100px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+        
+        .footer-logo {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 28px;
+            font-weight: 600;
+            letter-spacing: 10px;
+            color: var(--white);
+            margin-bottom: 20px;
+        }
+        
+        .footer-slogan {
+            font-size: 14px;
+            letter-spacing: 4px;
+            color: var(--gold);
+            margin-bottom: 40px;
+        }
+        
+        .footer-copy {
+            font-size: 12px;
+            color: rgba(255,255,255,0.4);
+            letter-spacing: 1px;
+        }
+        
+        .footer-beian {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 8px 16px;
+            font-size: 11px;
+            color: rgba(255,255,255,0.5);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            background: rgba(255,255,255,0.05);
+            border-radius: 4px;
+        }
+        
+        .footer-beian:hover { color: var(--gold); }
+
+        /* 微信二维码弹窗 */
+        .wechat-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(10,10,10,0.85);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 3000;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        
+        .wechat-modal.active { display: flex; opacity: 1; }
+        
+        .wechat-modal-content {
+            background: var(--white);
+            max-width: 420px;
+            width: 90%;
+            padding: 50px 40px;
+            position: relative;
+            transform: translateY(30px) scale(0.95);
+            transition: all 0.4s var(--ease-out);
+            text-align: center;
+        }
+        
+        .wechat-modal.active .wechat-modal-content { 
+            transform: translateY(0) scale(1); 
+        }
+        
+        .wechat-modal-close {
+            position: absolute;
+            top: 15px; right: 20px;
+            width: 40px; height: 40px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            font-size: 32px;
+            color: var(--gray);
+            line-height: 1;
+            transition: color 0.3s ease;
+        }
+        
+        .wechat-modal-close:hover { color: var(--ink); }
+        
+        .wechat-modal-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 28px;
+            font-weight: 400;
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+            color: var(--ink);
+        }
+        
+        .wechat-modal-subtitle {
+            font-size: 14px;
+            color: var(--gold);
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+        
+        .wechat-qr-container {
+            width: 220px;
+            height: 220px;
+            margin: 0 auto 25px;
+            padding: 15px;
+            border: 1px solid var(--stone);
+            background: var(--cream);
+        }
+        
+        .wechat-qr-img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+        
+        .wechat-modal-desc {
+            font-size: 15px;
+            color: var(--gray);
+            margin-bottom: 15px;
+        }
+        
+        .wechat-modal-note {
+            font-size: 12px;
+            color: var(--gold);
+            letter-spacing: 2px;
+        }
+
+        /* 弹窗 */
+        .modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(10,10,10,0.9);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 2000;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+        }
+        
+        .modal.active { display: flex; opacity: 1; }
+        
+        .modal-content {
+            background: var(--white);
+            max-width: 900px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            transform: translateY(30px);
+            transition: transform 0.4s var(--ease-out);
+        }
+        
+        .modal.active .modal-content { transform: translateY(0); }
+        
+        .modal-close {
+            position: absolute;
+            top: 20px; right: 20px;
+            width: 40px; height: 40px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .modal-close::before,
+        .modal-close::after {
+            content: '';
+            position: absolute;
+            width: 20px; height: 1px;
+            background: var(--ink);
+        }
+        
+        .modal-close::before { transform: rotate(45deg); }
+        .modal-close::after { transform: rotate(-45deg); }
+        
+        .modal-image {
+            width: 100%;
+            aspect-ratio: 16/10;
+            object-fit: cover;
+        }
+        
+        .modal-body { padding: 50px; }
+        
+        .modal-title {
+            font-family: 'Noto Serif SC', serif;
+            font-size: 32px;
+            font-weight: 400;
+            letter-spacing: 6px;
+            margin-bottom: 10px;
+        }
+        
+        .modal-spec {
+            font-size: 14px;
+            color: var(--gold);
+            letter-spacing:            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+        
+        .modal-desc {
+            font-size: 15px;
+            color: var(--gray);
+            line-height: 2;
+            margin-bottom: 40px;
+        }
+        
+        .modal-params {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            padding-top: 30px;
+            border-top: 1px solid var(--stone);
+        }
+        
+        .modal-param {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+        }
+        
+        .modal-param span:first-child { color: var(--gray); }
+        .modal-param span:last-child { color: var(--ink); font-weight: 500; }
+
+        /* 响应式适配 */
+        @media (max-width: 1200px) {
+            .hero-content { grid-template-columns: 1fr; text-align: center; }
+            .hero-title { font-size: 48px; }
+            .hero-desc { margin-left: auto; margin-right: auto; }
+            .hero-visual { display: none; }
+            .brand-content { grid-template-columns: 1fr; }
+            .brand-visual { order: 2; }
+            .brand-visual img { aspect-ratio: 16/9; }
+            .stats-grid { grid-template-columns: repeat(2, 1fr); }
+            .stat-item:nth-child(2)::after { display: none; }
+            .customize-grid { grid-template-columns: 1fr; }
+            .craft-grid { grid-template-columns: 1fr; }
+            .contact-container { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .nav { padding: 15px 20px; }
+            .nav-menu { display: none; }
+            .hero-content { padding: 0 30px; }
+            .hero-title { font-size: 36px; letter-spacing: 8px; }
+            .brand-section { padding: 80px 30px; }
+            .brand-title { font-size: 32px; }
+            .brand-tabs { gap: 30px; }
+            .brand-tab { font-size: 16px; letter-spacing: 2px; }
+            .brand-content { grid-template-columns: 1fr; gap: 40px; }
+            .brand-visual { order: 2; }
+            .brand-visual img { aspect-ratio: 16/9; }
+            .brand-quote { font-size: 18px; padding-left: 20px; }
+            .brand-features { gap: 20px; }
+            .feature-num { width: 50px; height: 50px; font-size: 20px; line-height: 46px; }
+            .philosophy-cards { grid-template-columns: 1fr; }
+            .strength-stats { grid-template-columns: repeat(2, 1fr); }
+            .strength-stat:nth-child(2)::after { display: none; }
+            .strength-features { grid-template-columns: 1fr; }
+            .section { padding: 80px 30px !important; }
+            .collection-grid { grid-template-columns: 1fr; gap: 20px; }
+            .collection-card-title { font-size: 20px; }
+            .stats-grid { grid-template-columns: 1fr; gap: 40px; }
+            .stat-item::after { display: none !important; }
+        }
+
+        @media (max-width: 480px) {
+            .collection-grid { grid-template-columns: 1fr; }
+            .collection-card-body { padding: 20px; }
+            .collection-card-title { font-size: 18px; letter-spacing: 2px; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav" id="nav">
+        <a href="#" class="nav-logo"><img src="images/logo.png" alt="晖春堂"></a>
+        <ul class="nav-menu">
+            <li><a href="#hero" class="active">首页</a></li>
+            <li><a href="#philosophy">品牌</a></li>
+            <li><a href="#collection">臻选</a></li>
+            <li><a href="#customize">定制</a></li>
+            <li><a href="#craftsmanship">工艺</a></li>
+            <li><a href="#contact">联系</a></li>
+        </ul>
+        <a href="#contact" class="nav-cta">加微信定制</a>
+    </nav>
+
+    <!-- 首页 Hero -->
+    <section class="section hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-label">HUICHUN TEA HOUSE</p>
+                <h1 class="hero-title">
+                    晖春堂
+                    <span>晖映雅室 · 春满茶堂</span>
+                </h1>
+                <p class="hero-desc">
+                    晨光初照，茶香袅袅。一张好茶台，是品茗的道场，亦是心灵的归处。<br><br>
+                    晖春堂甄选全球珍稀实木，以传统匠造技艺，融当代设计之美，
+                    为每一位懂茶之人，量身定制可传世的茶居雅器。
+                </p>
+                <div class="hero-actions">
+                    <a href="#customize" class="btn-primary">开启定制</a>
+                    <a href="#collection" class="btn-secondary">探索臻选</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-frame">
+                    <img src="images/ppbj.jpeg" alt="晖春堂茶台" class="hero-image">
+                    <div class="hero-image-badge">
+                        <span>始于</span>
+                        <strong>匠心</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">向下滚动</div>
+    </section>
+
+    <!-- 品牌页 - 标签模块 -->
+    <section class="section brand-section" id="philosophy">
+        <div class="brand-container">
+            <div class="brand-header">
+                <p class="section-tag">BRAND</p>
+                <h2 class="brand-title">晖春堂<br><em>品牌故事</em></h2>
+            </div>
+            
+            <!-- 标签导航 -->
+            <div class="brand-tabs">
+                <button class="brand-tab active" data-tab="philosophy-tab">品牌理念</button>
+                <button class="brand-tab" data-tab="strength-tab">品牌实力</button>
+            </div>
+            
+            <!-- 品牌理念内容 -->
+            <div id="philosophy-tab" class="brand-tab-content active">
+                <div class="brand-content">
+                    <div class="brand-visual">
+                        <img src="images/ppln.jpeg" alt="晖春堂品牌">
+                    </div>
+                    <div class="brand-text">
+                        <p class="brand-quote">"茶者，南方之嘉木也。一张好茶台，是品茗的道场，亦是心灵的归处。"</p>
+                        <p class="brand-desc">晖春堂创立于对东方生活美学的深切敬意。我们甄选全球珍稀实木，专注高端茶台私人定制。我们不止于制造茶台，更致力于构建一方承载人文精神与生活温度的茶居空间。<br><br>晖春堂隶属于珲春云序智联信息科技有限公司，是一家专注于高端茶空间定制的品牌管理企业。公司经营范围涵盖品牌管理、家具销售、家具零配件销售、家居用品销售、建筑装饰材料销售等业务。</p>
+                        <div class="brand-features">
+                            <div class="brand-feature">
+                                <span class="feature-num">材</span>
+                                <span class="feature-text">甄选良材</span>
+                            </div>
+                            <div class="brand-feature">
+                                <span class="feature-num">工</span>
+                                <span class="feature-text">匠心工艺</span>
+                            </div>
+                            <div class="brand-feature">
+                                <span class="feature-num">美</span>
+                                <span class="feature-text">东方美学</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 理念卡片 -->
+                <div class="philosophy-cards">
+                    <div class="philosophy-card">
+                        <div class="philosophy-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                                <path d="M2 17l10 5 10-5"/>
+                                <path d="M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <h4>传承匠心</h4>
+                        <p>三代制木技艺传承，每一道工序都精益求精，用双手的温度赋予木材灵魂。</p>
+                    </div>
+                    <div class="philosophy-card">
+                        <div class="philosophy-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <h4>时间沉淀</h4>
+                        <p>50-60天精工细作，不急于求成，让每一件作品都经得起时间的考验。</p>
+                    </div>
+                    <div class="philosophy-card">
+                        <div class="philosophy-card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                            </svg>
+                        </div>
+                        <h4>以诚相待</h4>
+                        <p>对待客户、合作伙伴，始终秉持诚信之道，建立长久互信的关系。</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 品牌实力内容 -->
+            <div id="strength-tab" class="brand-tab-content">
+                <div class="strength-stats">
+                    <div class="strength-stat">
+                        <div class="strength-stat-num">10万+</div>
+                        <div class="strength-stat-label">平方米</div>
+                        <div class="strength-stat-desc">智能制造基地</div>
+                    </div>
+                    <div class="strength-stat">
+                        <div class="strength-stat-num">3代</div>
+                        <div class="strength-stat-label">传承</div>
+                        <div class="strength-stat-desc">制木技艺积淀</div>
+                    </div>
+                    <div class="strength-stat">
+                        <div class="strength-stat-num">50-60</div>
+                        <div class="strength-stat-label">天</div>
+                        <div class="strength-stat-desc">精工细作周期</div>
+                    </div>
+                    <div class="strength-stat">
+                        <div class="strength-stat-num">终身</div>
+                        <div class="strength-stat-label">质保</div>
+                        <div class="strength-stat-desc">品质承诺</div>
+                    </div>
+                </div>
+                
+                <div class="strength-features">
+                    <div class="strength-feature">
+                        <div class="strength-feature-image">
+                            <img src="images/jd.jpeg" alt="智能制造基地">
+                        </div>
+                        <div class="strength-feature-content">
+                            <div class="strength-feature-icon">🏭</div>
+                            <div class="strength-feature-text">
+                                <h4>智能制造基地</h4>
+                                <p>10万平方米现代化生产基地，配备德国进口数控设备，实现传统工艺与智能制造的完美融合。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="strength-feature">
+                        <div class="strength-feature-image">
+                            <img src="images/bc.jpeg" alt="全球选材网络">
+                        </div>
+                        <div class="strength-feature-content">
+                            <div class="strength-feature-icon">🌲</div>
+                            <div class="strength-feature-text">
+                                <h4>全球选材网络</h4>
+                                <p>与北美、欧洲、东南亚优质林场建立长期合作，确保每一块木材都来源可追溯、品质有保障。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="strength-feature">
+                        <div class="strength-feature-image">
+                            <img src="images/td.jpeg" alt="大师设计团队">
+                        </div>
+                        <div class="strength-feature-content">
+                            <div class="strength-feature-icon">👨‍🎨</div>
+                            <div class="strength-feature-text">
+                                <h4>大师设计团队</h4>
+                                <p>汇聚国内外知名家具设计师，将东方美学与当代设计相结合，打造独具特色的茶台作品。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="strength-feature">
+                        <div class="strength-feature-image">
+                            <img src="images/wl.jpeg" alt="全国服务体系">
+                        </div>
+                        <div class="strength-feature-content">
+                            <div class="strength-feature-icon">🚚</div>
+                            <div class="strength-feature-text">
+                                <h4>全国服务体系</h4>
+                                <p>覆盖全国300+城市的配送安装网络，专业团队上门服务，确保每一件作品完美交付。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 臻选系列 -->
+    <section class="section collection" id="collection">
+        <div class="collection-container">
+            <div class="collection-header">
+                <p class="section-tag">COLLECTION</p>
+                <h2 class="section-title" style="font-family: 'Noto Serif SC', serif; font-size: 48px; font-weight: 300; letter-spacing: 8px;">臻选系列</h2>
+                <p style="font-size: 16px; color: var(--gray); margin-top: 20px; letter-spacing: 1px;">六款匠心之作，每一款皆为茶空间而生</p>
+            </div>
+            <div class="collection-grid">
+                <a href="product-yy.html" class="collection-card">
+                    <div class="collection-card-image">
+                        <img src="images/yy.jpeg" alt="云隐茶台" class="collection-card-img">
+                        <div class="collection-card-overlay">
+                            <span class="collection-card-view">查看详情</span>
+                        </div>
+                    </div>
+                    <div class="collection-card-body">
+                        <div class="collection-card-header">
+                            <h3 class="collection-card-title">云隐茶台</h3>
+                            <span class="collection-card-tag">典藏</span>
+                        </div>
+                        <p class="collection-card-spec">北美胡桃木 · 2.4-3.2M</p>
+                        <p class="collection-card-desc">云雾隐逸，超然物外。纹理如行云流水，尽显大气磅礴之势。</p>
+                    </div>
+                </a>
+                <a href="product-sf.html" class="collection-card">
+                    <div class="collection-card-image">
+                        <img src="images/sf.jpeg" alt="松风茶台" class="collection-card-img">
+                        <div class="collection-card-overlay">
+                            <span class="collection-card-view">查看详情</span>
+                        </div>
+                    </div>
+                    <div class="collection-card-body">
+                        <div class="collection-card-header">
+                            <h3 class="collection-card-title">松风茶台</h3>
+                            <span class="collection-card-tag">经典</span>
+                        </div>
+                        <p class="collection-card-spec">缅甸柚木 · 2.2-3.6M</p>
+                        <p class="collection-card-desc">松间清风，雅致悠然。质地细腻，香气宜人，营造宁静雅致空间。</p>
+                    </div>
+                </a>
+                <a href="product-yz.html" class="collection-card">
+                    <div class="collection-card-image">
+                        <img src="images/yz.jpeg" alt="月照茶台" class="collection-card-img">
+                        <div class="collection-card-overlay">
+                            <span class="collection-card-view">查看详情</span>
+                        </div>
+                    </div>
+                    <div class="collection-card-body">
+                        <div class="collection-card-header">
+                            <h3 class="collection-card-title">月照茶台</h3>
+                            <span class="collection-card-tag">臻品</span>
+                        </div>
+                        <p class="collection-card-spec">欧洲山榆木 · 2.2-3.5M</p>
+                        <p class="collection-card-desc">明月照临，静谧安详。色泽温润，纹理优美，彰显东方美学。</p>
+                    </div>
+                </a>
+                <a href="product-xy.html" class="collection-card">
+                    <div class="collection-card-image">
+                        <img src="images/xy.jpeg" alt="溪语茶台" class="collection-card-img">
+                        <div class="collection-card-overlay">
+                            <span class="collection-card-view">查看详情</span>
+                        </div>
+                    </div>
+                    <div class="collection-card-body">
+                        <div class="collection-card-header">
+                            <h3 class="collection-card-title">溪语茶台</h3>
+                            <span class="collection-card-tag">限量</span>
+                        </div>
+                        <p class="collection-card-spec">南美黄金檀木 · 2.9-3.9M</p>
+                        <p class="collection-card-desc">溪水低语，自然天成。木质坚硬，纹理细密，收藏级茶台之选。</p>
+                    </div>
+                </a>
+                <a href="product-zy.html" class="collection-card">
+                    <div class="collection-card-image">
+                        <img src="images/zy.jpeg" alt="竹韵茶台" class="collection-card-img">
+                        <div class="collection-card-overlay">
+                            <span class="collection-card-view">查看详情</span>
+                        </div>
+                    </div>
+                    <div class="collection-card-body">
+                        <div class="collection-card-header">
+                            <h3 class="collection-card-title">竹韵茶台</h3>
+                            <span class="collection-card-tag">雅集</span>
+                        </div>
+                        <p class="collection-card-spec">俄罗斯柞木 · 2.0-3.0M</p>
+                        <p class="collection-card-desc">竹影婆娑，韵味悠长。纹理如竹节般清雅，营造文人品茗意境。</p>
+                    </div>
+                </a>
+                <a href="product-sl.html" class="collection-card">
+                    <div class="collection-card-image">
+                        <img src="images/sl.jpeg" alt="山岚茶台" class="collection-card-img">
+                        <div class="collection-card-overlay">
+                            <span class="collection-card-view">查看详情</span>
+                        </div>
+                    </div>
+                    <div class="collection-card-body">
+                        <div class="collection-card-header">
+                            <h3 class="collection-card-title">山岚茶台</h3>
+                            <span class="collection-card-tag">珍藏</span>
+                        </div>
+                        <p class="collection-card-spec">北美白橡木 · 2.2-3.5M</p>
+                        <p class="collection-card-desc">山间岚气，空灵悠远。纹理如山峦般错落有致，增添艺术气息。</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 定制服务 -->
+    <section class="section customize" id="customize">
+        <div class="customize-container">
+            <div class="customize-header">
+                <p class="section-tag">CUSTOMIZATION</p>
+                <h2 class="section-title" style="font-family: 'Noto Serif SC', serif; font-size: 48px; font-weight: 300; letter-spacing: 8px;">尊享定制</h2>
+            </div>
+            <div class="customize-grid">
+                <div class="customize-card">
+                    <div class="customize-card-num">01</div>
+                    <h3 class="customize-card-title">甄选材质</h3>
+                    <p class="customize-card-desc">严选北美黑胡桃、缅甸花梨等名贵实木木材，每一块木材都经过严格筛选，确保纹理优美、质地坚硬。</p>
+                </div>
+                <div class="customize-card">
+                    <div class="customize-card-num">02</div>
+                    <h3 class="customize-card-title">珍稀辅材</h3>
+                    <p class="customize-card-desc">欧美进口珍稀木皮以及全球稀有天然大理石等辅助材料，为茶台增添独特的艺术价值。</p>
+                </div>
+                <div class="customize-card">
+                    <div class="customize-card-num">03</div>
+                    <h3 class="customize-card-title">匠心工艺</h3>
+                    <p class="customize-card-desc">传统工艺与现代工业级制造相结合，历时50-60天精工细作，每一个环节都追求极致完美。</p>
+                </div>
+            </div>
+            <div class="customize-process">
+                <div class="process-step">
+                    <div class="process-icon">壹</div>
+                    <div class="process-text">
+                        <h4>需求沟通</h4>
+                        <p>深入了解您的空间与需求</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon">贰</div>
+                    <div class="process-text">
+                        <h4>方案设计</h4>
+                        <p>设计师一对一专属定制</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon">叁</div>
+                    <div class="process-text">
+                        <h4>选材制作</h4>
+                        <p>甄选良材，匠心打造</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon">肆</div>
+                    <div class="process-text">
+                        <h4>品鉴交付</h4>
+                        <p>精工细作，视频验货</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="process-icon">伍</div>
+                    <div class="process-text">
+                        <h4>配送安装</h4>
+                        <p>全国配送，保障无忧</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 材质工艺 -->
+    <section class="section craftsmanship" id="craftsmanship">
+        <div class="craft-container">
+            <div class="craft-header">
+                <p class="section-tag">CRAFTSMANSHIP</p>
+                <h2 class="section-title" style="font-family: 'Noto Serif SC', serif; font-size: 48px; font-weight: 300; letter-spacing: 8px; color: var(--white);">材质工艺</h2>
+            </div>
+            <div class="craft-grid">
+                <div class="craft-item">
+                    <div class="craft-icon"><span>框</span></div>
+                    <div class="craft-content">
+                        <h3>欧洲进口榉木框架</h3>
+                        <p>选用欧洲优质榉木，质地坚硬、纹理优美，为茶台提供稳固支撑，经久耐用。</p>
+                    </div>
+                </div>
+                <div class="craft-item">
+                    <div class="craft-icon"><span>板</span></div>
+                    <div class="craft-content">
+                        <h3>E0级实木多层板</h3>
+                        <p>环保等级达到E0标准，健康无醛，结构稳定不易变形，确保使用安全。</p>
+                    </div>
+                </div>
+                <div class="craft-item">
+                    <div class="craft-icon"><span>石</span></div>
+                    <div class="craft-content">
+                        <h3>天然大理石</h3>
+                        <p>精选天然大理石，每一块纹理独一无二，宝格丽黑、寒江雪等珍稀品种彰显自然之美。</p>
+                    </div>
+                </div>
+                <div class="craft-item">
+                    <div class="craft-icon"><span>皮</span></div>
+                    <div class="craft-content">
+                        <h3>意大利ALPI木皮</h3>
+                        <p>采用意大利ALPI品牌木皮，色彩饱满、质感细腻，为茶台表面增添奢华质感。</p>
+                    </div>
+                </div>
+                <div class="craft-item">
+                    <div class="craft-icon"><span>漆</span></div>
+                    <div class="craft-content">
+                        <h3>意大利ICA油漆</h3>
+                        <p>使用意大利ICA环保油漆，色泽持久、触感温润，保护木材同时展现自然纹理。</p>
+                    </div>
+                </div>
+                <div class="craft-item">
+                    <div class="craft-icon"><span>艺</span></div>
+                    <div class="craft-content">
+                        <h3>传统与现代结合工艺</h3>
+                        <p>融传统匠心底蕴，赋现代精工技艺，演绎东方美学新质感。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section class="section contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>加微信定制</h2>
+                <div class="contact-item">
+                    <h4>品牌</h4>
+                    <p>晖春堂高端茶台定制</p>
+                </div>
+                <div class="contact-item">
+                    <h4>品鉴中心</h4>
+                    <p>中国 · 浙江 · 台州</p>
+                </div>
+                <div class="contact-item">
+                    <h4>服务时间</h4>
+                    <p>周一至周日 9:00-18:00</p>
+                </div>
+            </div>
+            <div class="contact-qr">
+                <h3>添加微信咨询</h3>
+                <p>扫码添加专属顾问，获取详细报价与定制方案</p>
+                <div class="contact-qr-img">
+                    <img src="images/kefu-qrcode.png" alt="微信二维码">
+                </div>
+                <p class="contact-qr-note">晖春堂 · 晖映雅室 春满茶堂</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="footer-logo">晖春堂</div>
+        <p class="footer-slogan">晖映雅室 · 春满茶堂</p>
+        <p class="footer-copy">© 晖春堂 版权所有</p>
+        <a href="https://beian.miit.gov.cn" target="_blank" class="footer-beian">吉ICP备2026002947号-3</a>
+    </footer>
+
+    <!-- 微信二维码弹窗 -->
+    <div class="wechat-modal" id="wechatModal" onclick="closeWechatModal(event)">
+        <div class="wechat-modal-content" onclick="event.stopPropagation()">
+            <button class="wechat-modal-close" onclick="closeWechatModal()">&times;</button>
+            <div class="wechat-modal-body">
+                <h3 class="wechat-modal-title">加微信定制</h3>
+                <p class="wechat-modal-subtitle">扫码添加专属顾问</p>
+                <div class="wechat-qr-container">
+                    <img src="images/kefu-qrcode.png" alt="微信二维码" class="wechat-qr-img">
+                </div>
+                <p class="wechat-modal-desc">获取详细报价与定制方案</p>
+                <p class="wechat-modal-note">晖春堂 · 晖映雅室 春满茶堂</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 产品详情弹窗 -->
+    <div class="modal" id="productModal" onclick="closeModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeModal()"></button>
+            <img src="" alt="" class="modal-image" id="modalImage">
+            <div class="modal-body">
+                <h3 class="modal-title" id="modalTitle"></h3>
+                <p class="modal-spec" id="modalSpec"></p>
+                <p class="modal-desc" id="modalDesc"></p>
+                <div class="modal-params">
+                    <div class="modal-param">
+                        <span>材质</span>
+                        <span id="modalMaterial">进口实木</span>
+                    </div>
+                    <div class="modal-param">
+                        <span>工艺</span>
+                        <span>传统榫卯</span>
+                    </div>
+                    <div class="modal-param">
+                        <span>定制周期</span>
+                        <span>50-60天</span>
+                    </div>
+                    <div class="modal-param">
+                        <span>质保期限</span>
+                        <span>终身维护</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 导航滚动效果
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // 平滑滚动
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // 微信二维码弹窗功能
+        function openWechatModal() {
+            document.getElementById('wechatModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeWechatModal(event) {
+            if (!event || event.target.id === 'wechatModal') {
+                document.getElementById('wechatModal').classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        }
+        
+        // 为所有"加微信定制"按钮添加点击事件
+        document.querySelectorAll('a[href="#contact"]').forEach(btn => {
+            if (btn.textContent.trim() === '加微信定制') {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    openWechatModal();
+                });
+            }
+        });
+
+        // 弹窗功能
+        function showModal(title, spec, desc, image) {
+            document.getElementById('modalTitle').textContent = title + '茶台';
+            document.getElementById('modalSpec').textContent = spec;
+            document.getElementById('modalDesc').textContent = desc;
+            document.getElementById('modalImage').src = image;
+            document.getElementById('modalImage').alt = title + '茶台';
+            
+            const material = spec.split(' · ')[0];
+            document.getElementById('modalMaterial').textContent = material;
+            
+            document.getElementById('productModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(event) {
+            if (!event || event.target.id === 'productModal') {
+                document.getElementById('productModal').classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+        });
+
+        // 品牌标签切换功能
+        document.querySelectorAll('.brand-tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                // 移除所有active类
+                document.querySelectorAll('.brand-tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.brand-tab-content').forEach(c => c.classList.remove('active'));
+                
+                // 添加active类到当前标签和对应内容
+                this.classList.add('active');
+                const tabId = this.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
